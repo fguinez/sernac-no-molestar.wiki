@@ -36,7 +36,7 @@ EMPRESA_SPAM_3
 ### Archivos prefabricados
 
 En la mayoría de los casos, seguramente no necesitarás algo demasiado específico, por lo que puedes descargar un archivo `empresas.txt` realizado por otra persona:
-- Todas las empresas (el archivo más utilizado de todos, contiene una extensa lista de empresas)
+- [Todas las empresas](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas.txt) (el archivo más utilizado de todos, contiene una extensa lista de empresas)
 
 
 ## Ya tengo mi archivo listo, ¿qué hago con él?
