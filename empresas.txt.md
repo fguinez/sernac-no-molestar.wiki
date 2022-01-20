@@ -43,6 +43,6 @@ En la mayoría de los casos, seguramente no necesitarás algo demasiado específ
 
 Para que el programa lo pueda leer, debes posicionar `empresas.txt` en la misma carpeta que la aplicación AutoNoMolestar de la siguiente forma:
 
-![Imagen de una carpeta que contiene el ejecutable AutoNoMolestar y el archivo empresas.txt](https://i.imgur.com/1Erfb41.png)
+![Imagen de una carpeta que contiene el ejecutable AutoNoMolestar y el archivo empresas.txt](https://imgur.com/OzFQp8b.png)
 
 ¡Y listo! ya puedes hacer doble click en AutoNoMolestar y disfrutar tu nueva vida sin spam 👌
