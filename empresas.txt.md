@@ -8,7 +8,7 @@ Por lo mismo, seguramente llegaste hasta aquí porque obtuviste un mensaje de er
 ```Java
 ERROR: Archivo 'empresas.txt' no encontrado. Debes añadir un archivo 'empresas.txt' en el directorio para continuar.
 ```
-Sigue leyendo para saber cóm solucionar el error.
+Sigue leyendo para saber cómo solucionar el error.
 
 ## ¿Qué es el archivo empresas.txt?
 
@@ -39,10 +39,24 @@ En la mayoría de los casos, seguramente no necesitarás algo demasiado específ
 - [Todas las empresas](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas.txt) (el archivo más utilizado de todos, contiene una extensa lista de empresas)
 
 
-## Ya tengo mi archivo listo, ¿qué hago con él?
+## ¿Puedo personalizar el nombre del archivo?
 
-Para que el programa lo pueda leer, debes posicionar `empresas.txt` en la misma carpeta que la aplicación AutoNoMolestar de la siguiente forma:
+Si! La forma correcta de hacerlo es añadiendo una variable `ARCHIVO_EMPRESAS` con el nombre de tu archivo en `data.txt`. Así un ejemplo de archivo `data.txt` que personaliza el nombre del archivo de empresas a `mi_lista_personal_de_empresas.txt` es:
+```
+RUT=123456780
+TELEFONO=+56912345678
+ARCHIVO_EMPRESAS=mi_lista_personal_de_empresas.txt
+```
+
+## Ya tengo mi archivo listo, ¿cómo lo ingreso al programa?
+
+Para que el programa lo pueda leer, debes posicionar tu archivo en la misma carpeta que la aplicación AutoNoMolestar de la siguiente forma:
 
 ![Imagen de una carpeta que contiene el ejecutable AutoNoMolestar y el archivo empresas.txt](https://imgur.com/OzFQp8b.png)
 
-¡Y listo! ya puedes hacer doble click en AutoNoMolestar y disfrutar tu nueva vida sin spam 👌
+En caso de que tengas varios archivos de empresa en la carpeta, el programa elegirá el archivo a utilizar con este orden de prioridad:
+1. Primero, intentará abrir el archivo indicado en la variable `ARCHIVO_EMPRESAS` de `data.txt` (en caso de existir).
+2. Si eso no funciona, buscará un archivo de nombre `empresas.txt`.
+3. Finalmente, si ninguna de las opciones anteriores prosperó, el programa abrirá aleatoriamente alguno de los archivos presentes de nombre `empresas-[algo].txt`
+
+Teniendo esto presente, ¡listo! ya puedes hacer doble click en AutoNoMolestar y disfrutar tu nueva vida sin spam 👌
