@@ -36,7 +36,18 @@ EMPRESA_SPAM_3
 ### Archivos prefabricados
 
 En la mayoría de los casos, seguramente no necesitarás algo demasiado específico, por lo que puedes descargar un archivo `empresas.txt` realizado por otra persona:
-- [Todas las empresas](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas.txt) (el archivo más utilizado de todos, contiene una extensa lista de empresas)
+- [Empresas más comunes](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-seleccion.txt) (el archivo más utilizado de todos, contiene una selección de las empresas y rubros más relacionados con el spam)
+- [Telecomuncaciones](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-telecomunicaciones.txt)
+- [Bancos](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-bancos.txt)
+- [Educación Superior](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-educacion-superior.txt) (Preuniversitarios, Universidades, Institutos Profesionales y Centros de Formación Técnica)
+- [Retail](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-retail.txt)
+- [Salud](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-salud.txt) (Isapres, Hospitales, Clínicas, Farmacias)
+- [Seguros](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-seguros.txt)
+- [Supermercados](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-supermercados.txt)
+- [Todas las empresas](https://github.com/fguinez/sernac-no-molestar/blob/main/empresas/empresas-all.txt) (37.386 empresas, demora varias horas en completar el bloqueo)
+
+
+Encuentra la lista completa de archivos [aquí](https://github.com/fguinez/sernac-no-molestar/tree/main/empresas).
 
 
 ## ¿Puedo personalizar el nombre del archivo?
