@@ -27,5 +27,17 @@ RUT=123456780
 TELEFONO=+56912345678
 ```
 
+## ¿Es seguro incluir mi clave única en el archivo?
+
+La respuesta a esta pregunta dependerá de tu caso particular.
+
+En primer lugar, este programa no recolecta información de ningún tipo e intenta mantener la clave única el menor tiempo posible en la memoria RAM. Puedes verificar esto revisando el código fuente en este mismo repositorio.
+
+Sin embargo, si no estás utilizando un computador personal puede que otra persona acceda a tu archivo `data.txt` y lea tu clave única. Así mismo, si tienes _malware_ de terceros instalado en tu equipo, tu información corre peligro de quedar expuesta.
+
+Por lo tanto, si tu equipo es personal y estás seguro que no está infectado con _malware_, no debería existir ningún problema en incluir tu clave única en el archivo. El programa lee la información en `data.txt` y la ingresa en la página del Servel tal como si lo estuvieras haciendo tu manualmente.
+
+Por el contrario, si compartes el equipo con otras personas o tienes sospechas de que pueda haber un programa malisioso en tu equipo, es preferible no incluir tu clave única en _data.txt_ e ingresar manualmente esta información cuando el programa cargue el menú de inicio de sesión.
+
 ## ¿Puedo personalizar el nombre del archivo?
 No puedes personalizar el nombre de este archivo. El programa está pensado para buscar variables en el archivo `data.txt` que se encuentra en la misma carpeta que el ejecutable y si no lo encuentra, asume que ninguna variable fue ingresada.
