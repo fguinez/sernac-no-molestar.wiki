@@ -7,5 +7,6 @@
 ## Módulos
 - [`main.py`](main.py)
 - [`scrapper.py`](scrapper.py)
+- [`check.py`](check.py)
 
 `⌛️ Trabajo en proceso`
